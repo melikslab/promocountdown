@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+	<name>promocountdown</name>
+	<displayName><![CDATA[Promo countdown]]></displayName>
+	<version><![CDATA[1.0.1]]></version>
+	<description><![CDATA[Display a countdown on active promotions]]></description>
+	<author><![CDATA[Meliks Lab]]></author>
+	<tab><![CDATA[front_office_features]]></tab>
+	<is_configurable>0</is_configurable>
+	<need_instance>0</need_instance>
+</module>
