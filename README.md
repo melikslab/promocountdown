@@ -20,6 +20,15 @@
 2. Upload the `promocountdown` folder into your PrestaShop `/modules/` directory.  
 3. Go to your PrestaShop back office → **Modules & Services**.  
 4. Find **PromoCountdown** and click **Install**.  
+---
+
+## 📸 Screenshots  
+
+**Countdown on Product Page**  
+![Countdown Demo](assets/img/countdown.jpg)  
+
+**Back Office Configuration**  
+![Discount Configuration](assets/img/discount_settings.jpg)  
 
 ---
 
